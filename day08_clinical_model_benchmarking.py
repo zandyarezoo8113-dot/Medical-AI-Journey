@@ -1,27 +1,28 @@
-# Day 08: Support Vector Machines (SVM) & Clinical Model Benchmarking
+import matplotlib.pyplot as plt
+import numpy as np
 
-## Overview
-In medical AI research, relying on a single classifier without comparative evaluation can lead to suboptimal diagnostic decisions. On **Day 8** of my 120-day Medical AI & Computer Vision research journey, I implemented a **Support Vector Machine (SVM)** classifier and benchmarked it against **Logistic Regression** and **K-Nearest Neighbors (KNN)** on a real-world clinical dataset.
+# نام مدل‌ها و امتیازهای فرضی (این اعداد را با خروجی واقعی کد خودت جایگزین کن)
+model_names = ['Logistic Regression', 'KNN (k=5)', 'SVM (RBF Kernel)']
+accuracy = [0.973, 0.947, 0.982]
+recall = [0.986, 0.958, 1.000]
+f1 = [0.979, 0.958, 0.986]
 
-## Dataset
-* **Source:** Wisconsin Breast Cancer Diagnostic Dataset (`scikit-learn`)
-* **Samples:** 569 clinical records (Malignant vs. Benign tumors)
-* **Features:** 30 real-valued diagnostic features computed from digitized images of fine needle aspirate (FNA) of breast masses.
+x = np.arange(len(model_names))
+width = 0.25
 
-## Methodology & Pipeline
-1. **Train-Test Split:** 80% training set, 20% testing set (`random_state=42`).
-2. **Feature Scaling:** Applied `StandardScaler` (fitted strictly on training data to prevent data leakage), which is critical for distance-based and margin-based algorithms like KNN and SVM.
-3. **Model Benchmarking:** Trained and evaluated three distinct classifiers under identical experimental conditions:
-   * **Logistic Regression** (`max_iter=1000`)
-   * **K-Nearest Neighbors (KNN)** (`n_neighbors=5`)
-   * **Support Vector Machine (SVM)** (`kernel='rbf'`, maximizing the decision boundary margin in high-dimensional space)
-4. **Clinical Evaluation Metrics:** Evaluated models using **Accuracy**, **Recall (Sensitivity)**, and **F1-Score** to balance false positives and false negatives in medical screening.
+fig, ax = plt.subplots(figsize=(9, 5))
+rects1 = ax.bar(x - width, accuracy, width, label='Accuracy', color='#2b5c8f')
+rects2 = ax.bar(x, recall, width, label='Recall (Sensitivity)', color='#e06c75')
+rects3 = ax.bar(x + width, f1, width, label='F1-Score', color='#61afef')
 
-## Key Takeaways
-* **Maximum Margin Classification:** SVM effectively separates high-dimensional clinical data by finding the optimal hyperplane that maximizes the margin between healthy and high-risk classes.
-* **Metric Alignment:** In clinical diagnostics, **F1-Score** and **Recall** provide a much more reliable assessment than Accuracy alone.
+ax.set_ylabel('Score (0 to 1)', fontsize=11, fontweight='bold')
+ax.set_title('Clinical Model Benchmarking: Wisconsin Breast Cancer Dataset', fontsize=12, fontweight='bold')
+ax.set_xticks(x)
+ax.set_xticklabels(model_names, fontsize=10, fontweight='bold')
+ax.set_ylim(0.90, 1.02)
+ax.legend(loc='lower right')
+ax.grid(axis='y', linestyle='--', alpha=0.5)
 
-## Tech Stack
-* Python 3
-* `scikit-learn` (`SVC`, `LogisticRegression`, `KNeighborsClassifier`, `StandardScaler`)
-* `pandas` & `NumPy`
+plt.tight_layout()
+plt.savefig('day08_benchmarking.png', dpi=300)
+plt.show()
