@@ -38,3 +38,5 @@ In medical AI research, relying on a single algorithm without comparative benchm
 * Python 3
 * `scikit-learn` (`SVC`, `LogisticRegression`, `KNeighborsClassifier`, `StandardScaler`)
 * `pandas` & `NumPy`
+
+| **Day 11** | **ROC & Threshold Tuning** | `roc_curve`, `auc`, Probability Calibration (`SVC`) | Achieved **0.994 AUC**; analyzed `0.50` vs `0.35` cutoffs to balance false alarms |
