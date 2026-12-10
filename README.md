@@ -40,3 +40,9 @@ In medical AI research, relying on a single algorithm without comparative benchm
 * `pandas` & `NumPy`
 
 | **Day 11** | **ROC & Threshold Tuning** | `roc_curve`, `auc`, Probability Calibration (`SVC`) | Achieved **0.994 AUC**; analyzed `0.50` vs `0.35` cutoffs to balance false alarms |
+
+| **Day 12** |** Model Interpretability **| RandomForestClassifier, Gini Feature Importance | Identified top clinical markers (worst area, worst concave points) without scaling |
+
+| **Day 13** |** Local Explainability** | SHAP (TreeExplainer), Waterfall Plots | Explained individual patient predictions to audit clinical risk factors |
+
+| **Day 14**  |** Cost-Sensitive Learning** | XGBoost (XGBClassifier), scale_pos_weight | Penalized false negatives during training to reduce missed malignant cases |
