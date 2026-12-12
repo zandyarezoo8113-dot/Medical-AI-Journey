@@ -46,3 +46,6 @@ In medical AI research, relying on a single algorithm without comparative benchm
 | **Day 13** |** Local Explainability** | SHAP (TreeExplainer), Waterfall Plots | Explained individual patient predictions to audit clinical risk factors |
 
 | **Day 14**  |** Cost-Sensitive Learning** | XGBoost (XGBClassifier), scale_pos_weight | Penalized false negatives during training to reduce missed malignant cases |
+
+
+| **Day 15** | **Imbalanced Evaluation** | `precision_recall_curve`, `PR-AUC` | Evaluated minority malignant class performance (`PR-AUC = 0.988`) |
