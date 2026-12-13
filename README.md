@@ -49,3 +49,7 @@ In medical AI research, relying on a single algorithm without comparative benchm
 
 
 | **Day 15** | **Imbalanced Evaluation** | `precision_recall_curve`, `PR-AUC` | Evaluated minority malignant class performance (`PR-AUC = 0.988`) |
+
+
+| **Day 16** | **Class Imbalance** | `SMOTE`, `imblearn.pipeline.Pipeline` | Built leak-free oversampling pipeline to boost minority class sensitivity |
+
