@@ -53,3 +53,5 @@ In medical AI research, relying on a single algorithm without comparative benchm
 
 | **Day 16** | **Class Imbalance** | `SMOTE`, `imblearn.pipeline.Pipeline` | Built leak-free oversampling pipeline to boost minority class sensitivity |
 
+
+| **Day 17** | **Probability Calibration** | `CalibratedClassifierCV`, `brier_score_loss` | Calibrated risk probabilities and verified alignment via Reliability Curves |
