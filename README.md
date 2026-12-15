@@ -55,3 +55,7 @@ In medical AI research, relying on a single algorithm without comparative benchm
 
 
 | **Day 17** | **Probability Calibration** | `CalibratedClassifierCV`, `brier_score_loss` | Calibrated risk probabilities and verified alignment via Reliability Curves |
+
+
+| **Day 18** | **Dimensionality Reduction** | `StandardScaler`, `PCA(n_components=2)` | Compressed 30 clinical features to 2D (63.2% variance) to visualize patient clusters |
+
