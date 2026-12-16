@@ -59,3 +59,5 @@ In medical AI research, relying on a single algorithm without comparative benchm
 
 | **Day 18** | **Dimensionality Reduction** | `StandardScaler`, `PCA(n_components=2)` | Compressed 30 clinical features to 2D (63.2% variance) to visualize patient clusters |
 
+
+| **Day 19** | **Feature Selection** | `RFECV`, `StratifiedKFold`, `RandomForest` | Eliminated redundant measurements to preserve peak Recall with minimal clinical features |
