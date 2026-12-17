@@ -61,3 +61,5 @@ In medical AI research, relying on a single algorithm without comparative benchm
 
 
 | **Day 19** | **Feature Selection** | `RFECV`, `StratifiedKFold`, `RandomForest` | Eliminated redundant measurements to preserve peak Recall with minimal clinical features |
+
+| **Day 20** |**Medical Imaging & Radiomics**| skimage.feature, GLCM Texture Analysis | Extracted Contrast, Homogeneity, and Energy biomarkers from image patches |
