@@ -65,3 +65,5 @@ In medical AI research, relying on a single algorithm without comparative benchm
 | **Day 20** |**Medical Imaging & Radiomics**| skimage.feature, GLCM Texture Analysis | Extracted Contrast, Homogeneity, and Energy biomarkers from image patches |
 
 | **Day 21** | **Deep Learning (PyTorch)** | PyTorch, nn.Module, BCEWithLogitsLoss | Built custom MLP with weighted loss and tracked training/validation convergence |
+
+| **Day 22** | **MLOps & Serialization** | Pipeline, joblib, Latency Benchmarking | Packaged scaler, model, and clinical threshold into a deployable artifact (<1ms latency) |
