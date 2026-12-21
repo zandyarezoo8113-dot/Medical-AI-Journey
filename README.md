@@ -70,3 +70,5 @@ In medical AI research, relying on a single algorithm without comparative benchm
 
 | **Day 23: Final** |**5-Model Clinical Benchmark**| Evaluated 5 models on held-out test set using Recall and PR-AUC
 selected calibrated RBF-SVM (threshold=0.35)|
+
+ |**Day 24: CT Scan Hounsfield Unit** |**(HU) Windowing** | Implemented Soft-Tissue and Bone windowing transforms to enhance lesion contrast prior to segmentation |
