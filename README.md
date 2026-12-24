@@ -76,3 +76,5 @@ selected calibrated RBF-SVM (threshold=0.35)|
  | **Day 25: Edge-Preserving Denoising** | **(Total Variation)** |Compared Gaussian smoothing vs. Chambolle Total Variation denoising to preserve tumor boundary sharpness|
 
 | **Day 26: Segmentation Evaluation with Dice Coefficient**| **Implemented Dice Similarity Coefficient**|| and RGB ground-truth vs| prediction overlap visualization|
+
+|**Day 27: Boundary Error Analysis via Hausdorff Distance**| |**Measured worst-case contour deviation between ground-truth**|and predicted tumor boundaries|
