@@ -81,3 +81,7 @@ selected calibrated RBF-SVM (threshold=0.35)|
 
 |**Day 28: Morphological Post-Processing for Segmentation Masks**|Applied binary opening |and| closing operations to eliminate false-positive speckles and fill internal
 mask holes|
+
+|**Day 29: Synchronized Spatial Augmentation for Image-Mask Pairs**|Implemented paired geometric transformations using nearest-neighbor interpolation (`order=0`) to |preserve discrete mask labels|
+
+|**Day 30: 3D Volumetric Multi-Planar Reconstruction (MPR)**|Extracted synchronized Axial, Coronal, and Sagittal orthogonal views from 3D voxel arrays|
