@@ -264,15 +264,15 @@ legend_items = [
     )
 
 ]
-
 fig.legend(
     handles=legend_items,
     loc='lower center',
-    bbox_to_anchor=(0.5, 0.19),
+    bbox_to_anchor=(0.5, 0.15), 
     frameon=False,
     fontsize=10,
     labelcolor='#c9d1d9'
 )
+
 
 
 # Volume Information
