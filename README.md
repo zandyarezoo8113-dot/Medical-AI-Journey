@@ -85,3 +85,5 @@ mask holes|
 |**Day 29: Synchronized Spatial Augmentation for Image-Mask Pairs**|Implemented paired geometric transformations using nearest-neighbor interpolation (`order=0`) to |preserve discrete mask labels|
 
 |**Day 30: 3D Volumetric Multi-Planar Reconstruction (MPR)**|Extracted synchronized Axial, Coronal, and Sagittal orthogonal views from 3D voxel arrays|
+
+|**Day 31: Predictive Uncertainty Quantification for Clinical Safety**|Quantified ensemble standard deviation across predictions to flag ambiguous cases for clinician review|
