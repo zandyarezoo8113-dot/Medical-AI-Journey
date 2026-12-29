@@ -87,3 +87,5 @@ mask holes|
 |**Day 30: 3D Volumetric Multi-Planar Reconstruction (MPR)**|Extracted synchronized Axial, Coronal, and Sagittal orthogonal views from 3D voxel arrays|
 
 |**Day 31: Predictive Uncertainty Quantification for Clinical Safety**|Quantified ensemble standard deviation across predictions to flag ambiguous cases for clinician review|
+
+| **Day 32: Covariate Shift & Data Drift Monitoring (KS-Test)** |Implemented two-sample Kolmogorov-Smirnov statistical tests to detect feature distribution shifts across clinical sites|
