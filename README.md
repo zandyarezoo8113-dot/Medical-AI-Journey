@@ -91,3 +91,7 @@ mask holes|
 | **Day 32: Covariate Shift & Data Drift Monitoring (KS-Test)** |Implemented two-sample Kolmogorov-Smirnov statistical tests to detect feature distribution shifts across clinical sites|
 
 | **Day 33: Integrated Clinical Decision** | Support Summary Card Synthesized calibrated risk probability, uncertainty status, and SHAP risk drivers into an interpretable clinical output card|
+
+
+| **Day 34** | **DICOM Intensity Rescaling** | `RescaleSlope`, `RescaleIntercept`, HU Windowing | Standardized raw scanner arrays into physical Hounsfield Units (`[-75, +175] HU`) |
+
