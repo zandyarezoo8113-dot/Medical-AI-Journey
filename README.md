@@ -92,6 +92,6 @@ mask holes|
 
 | **Day 33: Integrated Clinical Decision** | Support Summary Card Synthesized calibrated risk probability, uncertainty status, and SHAP risk drivers into an interpretable clinical output card|
 
-
 | **Day 34** | **DICOM Intensity Rescaling** | `RescaleSlope`, `RescaleIntercept`, HU Windowing | Standardized raw scanner arrays into physical Hounsfield Units (`[-75, +175] HU`) |
 
+| **Day 35** | **3D Voxel Resampling** | `scipy.ndimage.zoom`, Isotropic Spacing | Standardized anisotropic 3D volumes to uniform 1x1x1 mm physical geometry |
